@@ -1,0 +1,4 @@
+** Type Inference **
+- Type Inference merupakan fitur dimana kita tidak perlu menyebutkan Type Parameter ketika memanggil kode generic
+- Tipe data Type Parameter bisa dibaca secara otomatis misal dari parameter yang kita kirim
+- Namun perlu diingat pada beberapa kasus jika terjadi error karena type inference kita bisa dengan mudah memperbaikinya dengan cara menyebutkan type parameter nya saja

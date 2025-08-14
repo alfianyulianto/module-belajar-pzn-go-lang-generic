@@ -1,0 +1,3 @@
+** Tyepe Parameter Inheritance **
+- Go-Lang sendiri sebenarnya tidak memiliki pewarisan, namun seperti yang kita ketahui, jika kita membuat sebuah type dengan kontrak interface, maka dianggap sebagai implementasi interface tersebut
+- Type parameter juga mendukung hal serupa, kita bisa menggunakan constraint dengan menggunkan interface, maka secara otomatis semua interface yang compatible dengan type constraint tersebut bisa kita gunakan

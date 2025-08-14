@@ -1,0 +1,15 @@
+** Experimental Package **
+- Saat versi Go-Lang 1.18, terdapat experimental package yang banyak menggunakan fitur Generic, namun belum resmi masuk ke Go-Lang Standar Library
+- Kedapannya karena ini masih exprimental (percobaan) bisa jadi package ini akan berubah atau bahkan mungkin akan dihapus
+- https://pkg.go.dev/golang.org/x/exp
+- Silahkan install sebagai dependency di Go Modules menggunakan perintah :
+ go get golang.org/x/exp
+
+** Constraints Package **
+- Constraints Package berisi type declaration yang bisa kita gunakan untuk tipe data bawaan Go-Lang misal Number, Complex, Ordered, dan lain-lain
+- https://pkg.go.dev/golang.org/x/exp@v0.0.0-20250718183923-645b1fa84792/constraints
+
+** Maos & Slice Packages **
+- Terdapat juga package maps dan slices, yang berisi function untuk mengelola data Maps dan Slice namun sudah menggunakan fitur generic
+- https://pkg.go.dev/golang.org/x/exp@v0.0.0-20250718183923-645b1fa84792/maps
+- https://pkg.go.dev/golang.org/x/exp@v0.0.0-20250718183923-645b1fa84792/slices

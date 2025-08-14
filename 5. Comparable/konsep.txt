@@ -1,0 +1,3 @@
+** Comparable **
+- Selain any, di Go-Lang 1.18 terdapat tipe data comparable,
+- Comparable merupakan interface yang diimplemtasikan oleh tipe data yang bisa dibandingkan (menggunakan operator != dan ==), seperti booleans, numbers, strings, pointers, channels, interfaces, array yang isinya ada comparable type, atau structs yang fields nya adalah comparable type

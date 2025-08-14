@@ -1,0 +1,3 @@
+** Multiple Type Parameter **
+- Penggunaan Type Parameter bisa lebih dari satu, jika kita ingin menggunaan multiple type parameter, kita cukup menggunakan tanda , (koma) sebagai pemisah type parameter
+- Nama Type parameter harus berbeda tidak boleh sama jika menambah type parameter lebih dari satu

@@ -1,0 +1,3 @@
+** Generic Type **
+- Sebelumbya kita sudah bahas tentang generic di function
+- Generic juga bisa digunakan ketike membuat type

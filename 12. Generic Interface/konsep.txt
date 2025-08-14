@@ -1,0 +1,3 @@
+** Generic Interface **
+- Generic juga bisa kita gunakan di interface
+- Secara otomatis semua struct yang ingin mengikuti kontrak interface tersebut harus menggunakan generic juga

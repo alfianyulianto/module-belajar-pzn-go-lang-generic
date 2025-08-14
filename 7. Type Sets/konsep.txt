@@ -1,0 +1,13 @@
+** Type Sets **
+- Salah satu fitur menarik di Go-Lang generic adalah type sets
+- Dengan fitur ini, kita bisa menentukan lebih dari satu tipe constraint yang diperbolehkan pada type parameter
+- Type Sets sendiri kumpulan type parameter ke dalam sebuha interface
+
+** Membuat Type Sets **
+- Type sets adalah sebuah interface
+- Cara membaut Type Sets :
+    type NameTypeSets interface {
+        P | Q | R
+    }
+- Type Sets hanya bisa digunakan pada type parameter, tidak bisa digunakan sebagain tipe data field atau variable
+- Jika operator bisa digunakan disemua tipe data di dalam type sets, maka operator tersebut bisa digunakan dalam kode generic

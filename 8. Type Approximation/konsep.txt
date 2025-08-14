@@ -1,0 +1,6 @@
+** Type Declaration **
+- Kadang kita sering membuat Type Declaration, di Golang untuk tipe data lain, misal kita membuat tipe data Age untuk tipe data int
+- Secara default, jika kita gunakan Age sebagai type declaration untuk type int, lalu kita membuat Type Sets yang berisikan constraint int, maka tipe data Age dianggap tidak compatible dengan  Type Sets yang kita buat
+
+** Type Approximation **
+- Untungnya di Go-Lang memiliki fitur bernama Type Approximation, dimana kita bisa menyebutkan bahwa semua constraint dengan tipe tersebut dan juga yang memiliki tipe dasarnya adalah tipe tersebut maka bisa digunakan ~ (tilde)
